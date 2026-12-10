@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>問診票記入ソフト</title>
+<link rel="icon" href="entry-icon.png">
+<link rel="stylesheet" href="entry.css">
+</head>
+<body>
+<header class="hd">
+  <div class="brand"><span class="logo">✔</span><div><b>放射線業務従事者健康診断 問診票</b><small>記入ソフト ― 記入した内容は管理ソフトに自動で保存されます</small></div></div>
+  <div class="hd-r"><button class="btn ghost" id="btnHelp">？ 使い方</button><span id="conn" class="conn"></span><button class="btn ghost" id="btnQuit">終了</button></div>
+</header>
+<main class="wrap">
+  <section class="card" id="stepWho">
+    <h2><span class="n">1</span>部署と、あなたの氏名を選んでください</h2>
+    <div class="banner" id="examBanner"></div>
+    <div class="row">
+      <label class="fld"><span>部署</span><select id="selDept"></select></label>
+      <label class="fld grow"><span>氏名</span><select id="selPerson"></select></label>
+    </div>
+    <div class="hint" id="whoHint"></div>
+  </section>
+  <div id="formArea"></div>
+  <div id="doneArea"></div>
+</main>
+<div id="toast" class="toast" hidden></div>
+<script src="form_def.js"></script>
+<script src="entry.js"></script>
+</body>
+</html>

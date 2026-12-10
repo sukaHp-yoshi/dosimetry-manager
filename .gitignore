@@ -1,0 +1,38 @@
+# ソースコードだけを管理する。職員データ・DB・exe・バックアップ・架空データ・配布物は入れない
+# --- データ(最重要) ---
+data/
+data_conference/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.bak
+*.csv
+*.xlsx
+*.xls
+# --- ビルド・配布物 ---
+build/
+dist/
+dvd/
+院内導入用/
+成果物/
+発表資料/
+パッケージデザイン/
+ホームページ/
+ホームページ_単体版/
+資料/
+*.exe
+*.spec
+*.lnk
+*.pdf
+preview*.png
+# --- 開発環境・個人用 ---
+__pycache__/
+*.pyc
+.claude/
+.cursor/
+.ignore
+MEMORY.md
+CLAUDE.md
+運営方針/
+整理/
